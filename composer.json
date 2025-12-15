@@ -1,0 +1,15 @@
+{
+    "name": "ksan69/bank-app",
+    "autoload": {
+        "psr-4": {
+            "Bank\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "Vlad",
+            "email": "Vladkursed05@gmail.com"
+        }
+    ],
+    "require": {}
+}
